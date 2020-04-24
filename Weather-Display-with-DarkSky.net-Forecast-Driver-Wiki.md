@@ -2,7 +2,7 @@
 Weather-Display-With-DarkSky.net-Forecast-Driver.groovy)**
 Copyright 2020 @Matthew (Scottma61)
 
-**# ** PLEASE READ!!!** This driver requires a Personal Weather Station with Weather-Display software and uses waynedgrant's json webservice that makes your weather station's data available to the driver. If you do have a PWS and you do not use Weather-Display software then this driver WILL NOT WORK FOR YOU! In this case, try my driver that does not require a PWS 291 instead ...
+**# ** PLEASE READ!!!** This driver requires a Personal Weather Station with Weather-Display software and uses [waynedgrant's json webservice](https://github.com/HubitatCommunity/Weather-Display-With-DarkSky.net-Forecast-Driver) that makes your weather station's data available to the driver. If you do have a PWS and you do not use Weather-Display software then this driver WILL NOT WORK FOR YOU! In this case, try my driver that does not require a PWS 291 instead ...
 
 Please see extensive attributions and contributions at the end of this page.
 
