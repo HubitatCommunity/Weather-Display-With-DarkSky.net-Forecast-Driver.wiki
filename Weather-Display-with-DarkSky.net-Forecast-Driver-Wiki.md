@@ -160,7 +160,7 @@ If lux estimation is greater than 1,100 --> round to the nearest '800'
 else If lux estimation is greater than 400 --> round to the nearest '400'
 else set lux = 5
 
-Alernatively, if you have asolar radiation sensor reporting on your PWS you may choose to use that as the basis f a Lux calculation.  The calculation is a the solar raidiation watts per meter squared / 0.0079 / 12.8.  This provides a 'Lux' reading with an approximate high end of around 10-12,000.  If you don't like this calculation, edit the code to suite your needs.
+Alternatively, if you have a solar radiation sensor reporting on your PWS you may choose to use that as the basis of a Lux calculation.  The calculation is a the solar raidiation watts per meter squared / 0.0079 / 12.8.  This provides a 'Lux' reading with an approximate high end of around 10-12,000.  If you don't like this calculation, edit the code to suite your needs.
 
 **## Attributions:**
 	Many people contributed to the creation of this driver.  Significant contributors include:
