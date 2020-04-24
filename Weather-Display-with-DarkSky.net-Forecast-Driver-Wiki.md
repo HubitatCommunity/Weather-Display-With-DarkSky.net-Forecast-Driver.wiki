@@ -15,6 +15,7 @@ The driver exposes a default set of attributes for weather capabilities:
 * pressure
 * temperature
 * ultravioletIndex
+
 Plus a small set of 'Required for Dashboard' attributes (used by SmartTiles/SharpTool.io, and maybe some others)
 * city
 * feelsLike
