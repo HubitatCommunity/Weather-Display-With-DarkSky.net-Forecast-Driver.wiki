@@ -10,6 +10,10 @@ Please see extensive attributions and contributions at the end of this page.
 
 _DarkSky has been acquired by Apple_ ([Apple Acquires Weather App DarkSky - MacRumors](https://www.macrumors.com/2020/03/31/apple-acquires-weather-app-dark-sky/)) _Before proceeding with this driver make sure you have your API Key as they have stopped issuing those. The API will continue to work through the end of 2021, then it will not be available and this driver will no longer function._
 
+This driver is intended to pull data from data files on a web server created by [Weather-Display](http://www.weather-display.com) software. It will also supplement forecast data from [DarkSky.net](http://darksky.net). You will need your API key to use the forecast from those sites, but the driver will work without a forecast source too.
+
+The driver uses the Weather-Display data as the primary dataset. There are a few options you can select from like using your forecast source for illuminance/solar radiation/lux if you do not have those sensors. You will need to expose the Weather-Display data files using waynedgrant's json-webservice-wdlive work as discussed here: [Weather Displasy Driver data](https://community.hubitat.com/t/weather-display-driver/1938/10?u=matthew)
+
 **Some Notes:**
 The driver exposes a default set of attributes for weather capabilities:
 * humidity
